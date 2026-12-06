@@ -35,6 +35,71 @@ export type Issue = {
 
 export const issues: Issue[] = [
   {
+    number: 3,
+    date: '2026-12-06',
+    items: [
+      {
+        title: 'A climate archive was quietly wrong, and an AI agent helped prove it',
+        summary:
+          'Oak Ridge’s supercomputing centre holds a 968 TB archive from ECMWF’s 1 km “nature run” simulation. About 135 TB of it, the winds, turned out to be corrupted during processing: every value had been multiplied by the cosine of latitude. Two scientists and an AI agent diagnosed the error from the data alone and rebuilt the winds from fields that were unaffected.',
+        why:
+          'Routine checks that the bits and metadata are unchanged would all have passed. The split of work is the interesting part: the scientists noticed the problem and guessed its cause; the agent proposed the diagnosis, wrote the recovery code and judged results against criteria fixed in advance; the lead author approved every criterion and ran every job. For now, users are told to divide the winds by the cosine of latitude rather than regenerate the archive.',
+        source: 'arXiv preprint · IEEE BigData 2026 workshop',
+        url: 'https://arxiv.org/abs/2612.04729',
+        date: '2026-12-02',
+        illustration: 'archive-forensics',
+      },
+      {
+        title: 'Nearly every food carries all nine essential amino acids',
+        summary:
+          'Researchers profiled the protein in 443 foods eaten in the United States, from plants and meat to seafood, insects, fungi and algae, and matched 388 of them with environmental footprint data. Nearly all contained all nine essential amino acids.',
+        why:
+          'Plant foods had a somewhat lower and more variable share of essential amino acids, but the bigger differences lay in how much protein a food holds and at what cost. Ruminant meat and cheese were the least efficient per unit of protein; legumes, whole grains, nuts, seeds and mushrooms gave the best nutrition for their impact, and chicken breast combined the most protein with a low footprint.',
+        source: 'npj Science of Food',
+        url: 'https://www.nature.com/articles/s41538-026-01161-3',
+        date: '2026-12-03',
+        illustration: 'protein-foods',
+      },
+      {
+        title: 'El Salvador’s driest August on record',
+        summary:
+          'Drought in El Salvador, part of Central America’s Dry Corridor, has cost more than 13,000 households their corn, and some 313,000 tonnes of corn, beans and sorghum are at risk. Farmers and NGOs are turning to rainwater harvesting, ground cover instead of bare soil, pineapple “living barriers” and forest restoration around springs.',
+        why:
+          'Some of it pays: one farmer reports about $900 profit per harvest cycle from the new methods. But a climate scientist at the University of Costa Rica says nature-based fixes alone are insufficient, and dams or reservoirs may also be needed.',
+        source: 'Mongabay',
+        url: 'https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/',
+        date: '2026-12-03',
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02151542/Drought-affected-corn-crops-in-San-Isidro-Cabanas-1200x800.jpg',
+        imageAlt: 'Drought-affected corn crops in El Salvador',
+      },
+      {
+        title: 'India’s elephants are running out of room',
+        summary:
+          'India holds over 60 per cent of the world’s wild Asian elephants, yet more than 64 per cent of their suitable habitat has been lost since 1700. In 2024–25, encounters with elephants killed 624 people, and electrocution and train collisions are the leading human-related causes of elephant deaths.',
+        why:
+          'In August, India’s Supreme Court ordered a fresh survey of elephant corridors. The piece also has a rare good-news scene: in Assam, forest staff alerted the railways and the Rajdhani Express was stopped until a herd of around 90 elephants had crossed the track.',
+        source: 'Mongabay',
+        url: 'https://news.mongabay.com/2026/12/broken-corridors-shrinking-forests-leave-indias-elephants-under-pressure/',
+        date: '2026-12-01',
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01140854/2.-Hazardous-crossing-Dhenkanal-Odisha-pic-by-Dhritiman-Mukherjee-2-1200x800.jpg',
+        imageAlt: 'Elephants at a hazardous crossing in Odisha',
+      },
+      {
+        title: 'Uttarakhand’s women farmers are growing back endangered herbs',
+        summary:
+          'In high villages such as Ramni, women farmers are cultivating kutki and other rare Himalayan medicinal plants that are still mostly harvested from the wild, with saplings from state institutes and the NGO Udyogini. Farmers from Ramni and nearby villages recently shipped 150,000 kutki cuttings, with 200,000 more ready.',
+        why:
+          'Cultivation still meets barely 10 per cent of demand; the rest comes from wild harvest or imports. Certification often requires owning land, yet women own about 11 per cent of agricultural land, and medicinal crops are not covered by government crop insurance.',
+        source: 'Mongabay',
+        url: 'https://news.mongabay.com/2026/11/how-uttarakhands-women-farmers-are-reviving-endangered-himalayan-medicinal-plants/',
+        date: '2026-11-26',
+        home: true,
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25173154/Uttarakhands-women-farmers-1-1-1200x800.jpg',
+        imageAlt: 'Women farmers in Uttarakhand',
+      },
+    ],
+  },
+  {
     number: 2,
     date: '2026-11-23',
     items: [
