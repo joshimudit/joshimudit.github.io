@@ -35,6 +35,71 @@ export type Issue = {
 
 export const issues: Issue[] = [
   {
+    number: 4,
+    date: '2026-12-16',
+    items: [
+      {
+        title: 'The Amazon is less evergreen than it looks',
+        summary:
+          'Using 10-metre Sentinel-2 satellite images from 2019 to 2021 and machine learning, researchers at the University of Hong Kong mapped, month by month, how much of the Amazon canopy is bare. In 75.4 per cent of the mapped forest, leaf cover changes substantially through the year, including areas long thought to be evergreen.',
+        why:
+          'This matters for the models that estimate how much carbon the forest takes up. Once leaf loss, renewal and ageing were included, modelled annual photosynthetic uptake differed by 9.4 per cent, about 1.4 billion tonnes of carbon a year, and predictions of seasonal photosynthesis improved across 79.9 per cent of the forest. Water-related conditions best explained the timing, followed by soil and sunlight.',
+        source: 'University of Hong Kong · Nature',
+        url: 'https://www.eurekalert.org/news-releases/1153407',
+        date: '2026-11-25',
+        illustration: 'amazon-leaves',
+      },
+      {
+        title: 'Lagos data centres drink from aquifers nobody measures',
+        summary:
+          'Lagos holds nearly three-quarters of Nigeria’s commercial data-centre capacity and wants to roughly triple it by 2030, partly for AI workloads. No operator discloses its water use, boreholes are not metered, and heavy pumping has already drawn saltwater into the aquifers beneath the Lekki Peninsula.',
+        why:
+          'The state water utility serves fewer than 10 per cent of the city’s roughly 20 million people, and Nigeria has no law specific to data centres. The EU, by contrast, requires data centres of 0.5 MW or more to report their energy and water use. The infrastructure behind AI has a local water footprint, and here it lands on a city already short of water.',
+        source: 'Mongabay',
+        url: 'https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/',
+        date: '2026-12-04',
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04122747/7.-Lagos-ocean-_-Stefan-Lovgren-1200x800.jpeg',
+        imageAlt: 'The Lagos coastline',
+      },
+      {
+        title: 'An hour’s warning could save almost everyone',
+        summary:
+          'Researchers modelled outburst floods from two of Nepal’s most dangerous glacial lakes, Imja Tsho and Lower Barun. With no warning, worst-case floods could kill up to 996 and 1,825 people. A 30-minute warning halves those numbers; an hour cuts expected deaths by more than 99 per cent.',
+        why:
+          'Imja Tsho sits above villages on the trekking route to Everest, and Lower Barun above existing and planned hydropower: an extreme flood could reach the Arun III project, about 50 km away, in under two hours. Like the cyclone-warning story in issue 1, the point is that a warning saves lives only when people have time and a way to act on it.',
+        source: 'AGU · Water Resources Research',
+        url: 'https://news.agu.org/press-release/floods-from-the-himalayas-most-dangerous-lakes-could-kill-hundreds-an-hour-of-early-warning-could-save-almost-all-of-them/',
+        date: '2026-12-03',
+        image: 'https://news.agu.org/files/2026/12/Imja-Lake-scaled.jpg',
+        imageAlt: 'Imja Lake in the Nepalese Himalaya',
+      },
+      {
+        title: 'Farm work pays 38 per cent less',
+        summary:
+          'A new ILO report covering wages in 42 countries and self-employment income in 31 across Africa, Asia and Latin America, home to nearly 96 per cent of the world’s farm workforce, finds median agricultural wages are 38 per cent below the economy-wide median, even after adjusting for hours worked and purchasing power.',
+        why:
+          'Agriculture employed 915.7 million people in 2023, over a quarter of all jobs worldwide. More than nine in ten farm workers are informal, nearly four in five are self-employed and tend to earn less than wage workers, and women, just over a third of the farm workforce, make up almost half of its low-paid workers.',
+        source: 'International Labour Organization',
+        url: 'https://ilo.org/resource/news/agricultural-workers-face-significant-gaps-labour-income-and-working',
+        date: '2026-12-14',
+        image: 'https://www.ilo.org/sites/default/files/2026-12/Rice%20Harvest.png',
+        imageAlt: 'Rice farmers bundling seedlings',
+      },
+      {
+        title: 'Where wildlife smugglers fly unseen',
+        summary:
+          'Brazil’s environment agency IBAMA took in 23,575 trafficked animals in 2025, nearly 85 per cent of them birds. Investigators now track online trades, and the group Renctas monitors about 800 social-media and messaging groups.',
+        why:
+          'Seizure counts only show what gets caught. A 2025 study used AI on existing seizure data and global flight networks to find likely blind spots, flagging Brazilian airports such as Campinas, Porto Alegre, Curitiba, Salvador and Belo Horizonte as underreported hotspots. Its authors warn that raw incident counts can be biased and mislead policy.',
+        source: 'Mongabay',
+        url: 'https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/',
+        date: '2026-12-11',
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10174115/10-1200x800.jpg',
+        imageAlt: 'Photo from the Mongabay article on wildlife trafficking in Brazil',
+      },
+    ],
+  },
+  {
     number: 3,
     date: '2026-12-06',
     items: [
