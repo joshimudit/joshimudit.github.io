@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Mudit Joshi',
-  role: 'Systems scientist',
+  role: 'Researcher in climate, food and ecosystems',
   position: 'PhD researcher, Aarhus University',
   network: 'Marie Skłodowska-Curie doctoral network AGRI-DRY',
   email: 'mjoshi@bio.au.dk',
