@@ -35,6 +35,71 @@ export type Issue = {
 
 export const issues: Issue[] = [
   {
+    number: 5,
+    date: '2026-12-21',
+    items: [
+      {
+        title: 'An old salt pot seems to draw out microplastics',
+        summary:
+          'Sri Lankan kitchens once kept salt in a lunu polkatta, a pot made from a coconut shell. Researchers stored food-grade salt in these pots and in glass containers for three months. In the coconut shells the number of microplastic particles fell by about 73 per cent; in glass there was no comparable change.',
+        why:
+          'The clue is the crust of salt that forms on the outside of the shell, traditionally believed to carry impurities away: it held more, and larger, plastic particles than the salt inside. Nobody yet knows how it works, and the authors say food safety, durability and iodine loss need testing first. They see it as a complement to stopping plastic at its source, not a replacement.',
+        source: 'Mongabay · Ceylon Journal of Science',
+        url: 'https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/',
+        date: '2026-12-18',
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18132146/image-1.png',
+        imageAlt: 'Image from the Mongabay article on Sri Lanka’s coconut-shell salt pots',
+      },
+      {
+        title: 'When farm insurance pays for staying the same',
+        summary:
+          'A study of US farm policy argues that crop insurance and disaster aid reward business as usual over adapting to climate change. Corn, which relies heavily on fossil fuels, received almost a third of all crop insurance subsidies in 2025, while payments for drought-hit grazing do not require changes such as planting drought-resistant forage.',
+        why:
+          'A safety net can cover this year’s loss and still leave the farm just as exposed next year; the authors call the system “maladaptive”. The case rests on how the programmes are designed and on existing literature, not on a survey of farmers. The work was funded by Earthjustice and the Tilt Collective, which had no role in the study.',
+        source: 'PLOS · PLOS Climate',
+        url: 'https://www.eurekalert.org/news-releases/1155580',
+        date: '2026-12-16',
+        illustration: 'farm-insurance',
+      },
+      {
+        title: 'Rangers’ knowledge sharpens a wetland map',
+        summary:
+          'In northern Australia’s Daly River catchment, Charles Darwin University worked with the Malak Malak Rangers to map wetlands from Sentinel-1 and Sentinel-2 satellite images. Adding traditional ecological knowledge to the satellite data and machine learning raised the map’s accuracy from 89 to 98 per cent.',
+        why:
+          'Wetlands hidden under vegetation, or flooded for only part of the year, are easy to miss from space, and the Northern Territory had no comprehensive wetland map. The new one separates seven wetland types. The rangers say it helps them manage their traditional lands and plan flood evacuations.',
+        source: 'Charles Darwin University · Remote Sensing Applications: Society and Environment',
+        url: 'https://www.cdu.edu.au/news/using-satellites-traditional-knowledge-map-natures-grocery-store',
+        date: '2026-12-16',
+        image: 'https://www.cdu.edu.au/files/styles/content_desktop_1x/public/2026-12/IMG_3761.JPG.webp?itok=jx2PS863',
+        imageAlt: 'The Daly River catchment in Australia’s Northern Territory',
+      },
+      {
+        title: 'Which farmers will stop asking the chatbot?',
+        summary:
+          'FarmerChat, an AI advice service run by the organisation Digital Green, serves more than 830,000 farmers, but many users of such chatbots drift away. Researchers built a system that predicts who is about to leave, combining usage patterns with signals drawn out by a language model, and explains its predictions.',
+        why:
+          'AI advice only helps farmers who keep using it, and the clues are thin: sparse histories, task-focused chats and users with limited digital literacy. The authors project that the tool could keep 14,200 more farmers or avoid 50,000 false alerts a year. That is an estimate alongside a pilot, not a measured result, and the paper is a preprint.',
+        source: 'arXiv preprint',
+        url: 'https://arxiv.org/abs/2612.18038',
+        date: '2026-12-11',
+        illustration: 'farmer-chat',
+      },
+      {
+        title: 'A frog last recorded in 1985 turns up in Uttarakhand',
+        summary:
+          'The Dehradun stream frog was known from a single specimen collected near Chakrata in 1985. Surveying 14 stream sites between 2023 and 2026, researchers found two of them by a rocky stream near Maneri, about 65 km away, and obtained the species’ first genetic reference sequence from a mouth swab.',
+        why:
+          'A sighting in 2011 turned out to be a misidentification, and surveys around Chakrata in 2023–24 found none, so the frog may be gone from the place where it was first collected. Streams in this river basin face plastic waste from tourism, construction and farm runoff, though the effect on the frog is not yet known. The researchers suggest small reserves on the stretches where it was found, looked after with local communities.',
+        source: 'Mongabay',
+        url: 'https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/',
+        date: '2026-12-14',
+        home: true,
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14045826/Chakrata-Torrent-Frogc-Saurav-Chaudhary-Amit-Badola-1200x800-1.jpeg',
+        imageAlt: 'The Dehradun stream frog, photographed by Saurav Chaudhary and Amit Badola',
+      },
+    ],
+  },
+  {
     number: 4,
     date: '2026-12-16',
     items: [
