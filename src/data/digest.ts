@@ -35,6 +35,72 @@ export type Issue = {
 
 export const issues: Issue[] = [
   {
+    number: 6,
+    date: '2026-12-28',
+    items: [
+      {
+        title: 'Clean corn, on paper',
+        summary:
+          'In northern Thailand, many farmers who grow corn for animal feed burn their fields after the harvest, adding to the smoke that makes Chiang Mai one of the world’s most polluted cities from March to May. A Mongabay investigation finds gaps in the traceability systems meant to keep corn from burned land out of feed supply chains.',
+        why:
+          'CP Group, Southeast Asia’s biggest meat exporter, registers suppliers’ land titles and GPS coordinates and watches the plots by satellite for burning. It reports full traceability for Thai plots, while mapping in Laos and Myanmar is still under way. One trader described silos renting copies of farmers’ land titles to pass off corn from burned land as clean, at about 3,000 baht (US$89) per 30 tonnes; CP says fraud is possible and that it would investigate. In one subdistrict, reportedly, fewer than 10 per cent of farmers hold land titles at all. The smoke itself is not settled either: Chiang Mai University data for 2020–2024 attribute most fire-related pollution to forest fires, and the share from farms is not established.',
+        source: 'Mongabay',
+        url: 'https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/',
+        date: '2026-12-23',
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22092312/54855895591_1a59e291c2_o.jpg',
+        imageAlt: 'Harvested corn in Thailand (UNDP Thailand via Flickr)',
+      },
+      {
+        title: 'Can an AI agent build a research dataset?',
+        summary:
+          'Researchers from the Shanghai Artificial Intelligence Laboratory and three Shanghai universities turned 40 published Earth-science studies into tasks for AI agents: combine varied data sources and apply each paper’s methods to produce a research-quality dataset. They tested 11 language models in 17 agent set-ups, checking the results against the experts’ own datasets and against independent observations.',
+        why:
+          '59.2 per cent of the outputs passed scientific-consistency checks, 15.0 per cent reached expert quality or better, and 0.7 per cent beat the expert dataset on independent validation. Most zero scores came from agents that never delivered a product, not from products that were scientifically wrong, and spelling out the method did not reliably close the gap to expert quality. The tasks were drawn from papers in the journal Earth System Science Data. The study is a preprint.',
+        source: 'arXiv preprint',
+        url: 'https://arxiv.org/abs/2612.29183',
+        date: '2026-12-17',
+        illustration: 'earth-data',
+      },
+      {
+        title: 'Hunters spot a new caribou disease',
+        summary:
+          'In September 2023, Inuit hunters from Kugluktuk in Nunavut, Canada, opened caribou that looked healthy and found organs coated in thick yellow fluid; about a quarter of that month’s harvest showed the signs. Through a community wildlife-health programme running since 2014, samples reached researchers at the University of Calgary, who traced the disease to two parasitic worms spread by biting insects.',
+        why:
+          'It is the first known outbreak of these worms in caribou in Canada. The researchers suspect a warming Arctic, with insects spreading north and biting for longer, but that is a hypothesis rather than a proven cause. The worms do not infect people, and hunters now discard only the affected tissue. What the outbreak means for the Bluenose-East herd, which fell from more than 100,000 animals in 2000 to about 28,700 in 2025, is not yet known.',
+        source: 'Mongabay · Scientific Reports',
+        url: 'https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/',
+        date: '2026-12-25',
+        image: 'https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1-1200x800.jpg',
+        imageAlt: 'Image from the Mongabay article on the caribou disease in Nunavut',
+      },
+      {
+        title: 'Will a photo of a dry river still be believed?',
+        summary:
+          'Peruvian-Mexican photographer Musuk Nolte documented the 2024 Amazon droughts, when the Solimões River was so low that he could walk along its bed. In an essay for Dialogue Earth he asks what such pictures are worth now that AI-generated images are making people doubt photographs as proof.',
+        why:
+          'Nolte worries that even real documentation of an ecological disaster may now be doubted. He argues that photojournalism, especially from the Global South, still matters because its value lies in starting conversations and prompting a response. It is one photographer’s view rather than a study; he plans to return to the Amazon as El Niño approaches.',
+        source: 'Dialogue Earth',
+        url: 'https://dialogue.earth/en/nature/musuk-nolte-the-amazon-is-changing-will-we-still-believe-what-we-see/',
+        date: '2026-12-23',
+        image: 'https://dialogue.earth/content/uploads/2026/12/20261223_Musuk-Nolte-cover-illustration_VipinSketchplore_DialogueEarth_thumbnail.jpeg',
+        imageAlt: 'Cover illustration for Musuk Nolte’s essay, by Vipin Sketchplore for Dialogue Earth',
+      },
+      {
+        title: 'Uttarakhand’s forest councils go on hunger strike',
+        summary:
+          'Sarpanches of Uttarakhand’s Van Panchayats, the village councils that manage local forests and water, began a relay hunger strike at the Forest Department headquarters in Dehradun. They want their rights over unreserved forest land restored, the Van Panchayat Rules amended, and village pradhans removed as chairs of forest committees.',
+        why:
+          'The sarpanches say powers they held under the 2006 Van Panchayat Rules have been taken away bit by bit, to the point that they can no longer supply timber for cremations and weddings. They also want copies of the original demarcation maps of their forests and the revival of councils that were dissolved. The Chief Conservator of Forests for Van Panchayats says draft amendments are nearly ready and will go to the state government, which has the final say. At stake is how much say villages keep over the forests they use.',
+        source: 'Garhwal Post',
+        url: 'https://garhwalpost.in/van-panchayat-sarpanches-go-on-hunger-strike-demand-restoration-of-forest-rights/',
+        date: '2026-12-24',
+        home: true,
+        image: 'https://garhwalpost.in/wp-content/uploads/2026/12/Van-Panchayat-sarpanches-go-on-hunger-strike-demand-restoration-of-forest-rights.jpg',
+        imageAlt: 'Image from the Garhwal Post article on the Van Panchayat hunger strike',
+      },
+    ],
+  },
+  {
     number: 5,
     date: '2026-12-21',
     items: [
